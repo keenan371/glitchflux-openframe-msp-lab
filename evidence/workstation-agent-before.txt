@@ -1,0 +1,7 @@
+Computer: GFF-CAD-01  2026-12-25T18:40:49
+OpenFrame services: NONE FOUND (not enrolled)
+C:\Program Files\OpenFrame         False
+C:\ProgramData\OpenFrame           False
+C:\Program Files\Orbit             False
+C:\Program Files\Mesh Agent        False
+Tenant reachable on 443: True

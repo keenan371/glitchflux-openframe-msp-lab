@@ -1,0 +1,10 @@
+Server isolation test  GFF-CAD-01  2026-12-25T19:43:16
+PASS  OpenFrame tenant reachable on 443
+PASS  laptop address 192.168.56.1 blocked (445)
+PASS  laptop address 192.168.77.1 blocked (445)
+PASS  laptop address 192.168.67.1 blocked (445)
+PASS  laptop via NAT address 10.0.2.2 blocked (445)
+PASS  laptop Ollama via 10.0.2.2 blocked (11434)
+PASS  OT lab address 10.77.40.10 blocked (22)
+INFO  control: laptop 192.168.56.1:445 reachable with the rule off = True
+PASS  block rule is back on

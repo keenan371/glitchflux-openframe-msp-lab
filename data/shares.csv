@@ -1,0 +1,9 @@
+Folder,Modify,Read
+01_Drawings,Engineering,Production;Quality;Management
+02_CNC_Programs,Engineering,Production;Management
+03_Work_Orders,Production;Management,Engineering;Quality;Maintenance;Shipping;Office
+04_Quality,Quality,Engineering;Production;Management
+05_Maintenance,Maintenance,Production;Management
+06_Safety,Management,Engineering;Production;Quality;Maintenance;Shipping;Office
+07_Shipping,Shipping,Production;Management;Office
+08_Office_Private,Office;Management,

@@ -1,0 +1,21 @@
+--- Status
+Spooler: Running / Automatic
+Firewall: Domain=True Private=True Public=True
+Bad server name entry present: False
+--- Spooler
+Spooler: Stopped / Disabled
+Firewall: Domain=True Private=True Public=True
+Bad server name entry present: False
+--- Firewall
+Spooler: Stopped / Disabled
+Firewall: Domain=True Private=False Public=True
+Bad server name entry present: False
+--- ServerName
+Spooler: Stopped / Disabled
+Firewall: Domain=True Private=False Public=True
+Bad server name entry present: True
+GFF-SRV-01 now resolves to: 10.77.50.99
+--- Reset
+Spooler: Running / Automatic
+Firewall: Domain=True Private=True Public=True
+Bad server name entry present: False

@@ -1,0 +1,6 @@
+*.txt.secret
+evidence/private/
+*.log
+ENROLL-*.cmd
+# Local-only files
+evidence/existing-labs-*.txt

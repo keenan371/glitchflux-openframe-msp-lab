@@ -1,0 +1,20 @@
+
+DNS records: @=10.77.50.10, DomainDnsZones=10.77.50.10, ForestDnsZones=10.77.50.10, gff-srv-01=10.77.50.10
+Internet DNS: True
+  Engineering: 2
+  Maintenance: 1
+  Management: 2
+  Office: 3
+  Production: 4
+  Quality: 1
+  Shipping: 1
+Share: C:\GFF-Data\Production
+  01_Drawings: 2 file(s)
+  02_CNC_Programs: 1 file(s)
+  03_Work_Orders: 1 file(s)
+  04_Quality: 1 file(s)
+  05_Maintenance: 1 file(s)
+  06_Safety: 1 file(s)
+  07_Shipping: 1 file(s)
+  08_Office_Private: 1 file(s)
+Leftover password files: 0

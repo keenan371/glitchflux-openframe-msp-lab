@@ -1,0 +1,6 @@
+Order,Title,Requester,Device,Priority,Description,Setup,Fix
+1,Cannot print the job traveler,Tomas Berg (Production),GFF-CAD-01,High,"Nothing comes out when I print the traveler for WO-26118. The laser is waiting on it.",50-demo-fault.ps1 -Fault Spooler,Set Print Spooler to Automatic and start it
+2,Drawings folder will not open,Dale Okafor (Engineering),GFF-CAD-01,High,"I get an error opening the Production share. I need GFF-1042 rev C before second shift.",50-demo-fault.ps1 -Fault ServerName,Remove the wrong GFF-SRV-01 line from the hosts file and clear the DNS cache
+3,Firewall turned off on the CAD PC,Monitoring alert,GFF-CAD-01,Medium,"The Private firewall profile is off.",50-demo-fault.ps1 -Fault Firewall,Turn the Private profile back on and confirm all three are on
+4,New hire needs access to CNC programs,Priya Lindqvist (Management),GFF-SRV-01,Normal,"New manufacturing engineer starts Monday. Same access as Renee Castellano.",none,Create the account and add it to GFF-Engineering
+5,Monthly Windows updates,BlueHippoCyber (scheduled),Both,Normal,"Check missing updates and install outside production hours.",none,Snapshot first. Workstation first. Server last with an approved restart window

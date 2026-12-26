@@ -1,0 +1,14 @@
+GlitchFlux acceptance test  GFF-CAD-01  2026-12-25T19:42:55
+PASS  joined to glitchflux.test
+PASS  server reachable on plant network (SMB 445)
+PASS  domain secure channel
+PASS  OpenFrame tenant reachable on 443
+PASS  isolation: laptop address 192.168.56.1 blocked (445)
+PASS  isolation: laptop address 192.168.77.1 blocked (445)
+PASS  isolation: laptop address 192.168.67.1 blocked (445)
+PASS  isolation: OT lab address 10.77.40.10 blocked (22)
+PASS  CAD lead dokafor can write 01_Drawings
+PASS  machinist jpruitt can read 01_Drawings
+PASS  machinist jpruitt cannot write 01_Drawings
+PASS  machinist jpruitt cannot open 08_Office_Private
+PASS  accounting gtillery can write 08_Office_Private
