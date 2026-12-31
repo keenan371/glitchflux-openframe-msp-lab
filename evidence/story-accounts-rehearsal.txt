@@ -1,0 +1,41 @@
+
+  NEW HIRE CREATED: Remy Calloway, CAD Technician
+  Groups for rcastellano: Domain Users, GFF-Engineering
+  Groups for rcalloway: Domain Users, GFF-Engineering
+  PASS  Same groups as the coworker
+  Must set a new password at first sign-in: yes
+
+
+  SIGNED IN AS: Remy Calloway (rcalloway)
+  PASS  Can sign in
+  PASS  Is not an administrator
+  Folders Remy can see: 01_Drawings, 02_CNC_Programs, 03_Work_Orders, 04_Quality, 06_Safety
+  PASS  Opens 01_Drawings
+  PASS  Saves to 01_Drawings
+  PASS  Opens 02_CNC_Programs
+  PASS  Opens 03_Work_Orders
+  PASS  BLOCKED from changing 03_Work_Orders
+  PASS  08_Office_Private is hidden from the list
+  PASS  BLOCKED from opening a file in 08_Office_Private
+
+
+  TEMP WORKER READY: Wes Tanaka, groups: Domain Users, GFF-Production
+
+
+  BEFORE: Wes Tanaka (wtanaka)
+  PASS  Can sign in
+  PASS  Opens 02_CNC_Programs
+
+  ACTION: disable account, remove department groups
+
+  AFTER
+  PASS  New sign-in refused, same password (Windows code 1331: This user can't sign in because this account is currently disabled)
+  NOTE  File session that was already open still works: YES
+  ACTION: closed 1 open file session(s)
+  PASS  Open session is cut off too (ERROR: This user can't sign in because this account is currently disabled.)
+  PASS  No department groups left
+  PASS  Account kept but disabled, so the history stays
+
+  removed rcalloway
+  removed wtanaka
+  All accounts in Staff: 14

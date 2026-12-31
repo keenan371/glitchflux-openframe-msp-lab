@@ -37,6 +37,18 @@ Each VM has two network cards. The plant network has no gateway. The NAT card ca
 4. `41-server-isolation-test.ps1` checks the server's isolation. `40-acceptance-test.ps1`, run on the workstation, checks the network, domain, isolation and folder rights.
 5. `30-enroll-from-clipboard.ps1` runs a fresh OpenFrame install command inside one VM without printing or saving it.
 
+## What was shown working
+| Job | Proof |
+|---|---|
+| Print service fixed remotely, ticket closed | [screenshot](evidence/screenshots/13-spooler-fixed.png) |
+| New hire gets only the right folders, 10 of 10 checks | [screenshot](evidence/screenshots/18-new-hire-access-test.png) |
+| Departing worker locked out, 6 of 6 checks | [screenshot](evidence/screenshots/21-offboarding-proof.png) |
+| Monitoring caught a real mistake in this build | [screenshot](evidence/screenshots/28-real-incident-details.png) |
+| Employee asks for help and gets fixed remotely | [screenshot](evidence/screenshots/51-employee-sees-resolved.png) |
+| Employee can't open the admin tools | [screenshot](evidence/screenshots/52-employee-blocked-from-admin.png) |
+
+Most faults were set up on purpose. Updates were planned, not installed: [docs/MAINTENANCE_PLAN.md](docs/MAINTENANCE_PLAN.md). This lab has no PLC, HMI or machine controls.
+
 ## Demos
 [docs/DEMO_RUNBOOK.md](docs/DEMO_RUNBOOK.md) covers RMM, service desk, patching and remote support, with faults that can be switched on and off.
 

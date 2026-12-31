@@ -1,0 +1,17 @@
+
+  GFF-SRV-01 HEALTH  2026-12-30 15:57
+  Windows build                Microsoft Windows Server 2022 Standard Evaluation 10.0.20348.587
+  Last restart                 12/30/2026 2:21:29 PM
+  Service NTDS                 Running, Automatic
+  Service DNS                  Running, Automatic
+  Service Netlogon             Running, Automatic
+  Service LanmanServer         Running, Automatic
+  Service Spooler              Running, Automatic
+  Service W32Time              Running, Automatic
+  Firewall profiles on         Domain, Private, Public
+  Drive C free                 45.6 of 59.5 GB
+  Drive C encryption           BitLocker feature not installed
+  Restart waiting              False
+  Production share             online, 8 folders
+  Installed updates            KB5010523, KB5011497, KB5008882
+
