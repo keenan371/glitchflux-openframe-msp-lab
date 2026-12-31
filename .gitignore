@@ -5,3 +5,7 @@ ENROLL-*.cmd
 # Local-only files
 evidence/existing-labs-*.txt
 website-case-study/
+# Internal working notes and full-size art
+docs/STATUS.md
+docs/PRODUCTION_DOWN_SCRIPT.md
+media/art/originals/
